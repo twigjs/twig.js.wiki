@@ -14,7 +14,7 @@ Twig.js is available as a Node package which you can install from npm
 
     npm install twig
 
-Twig is compatible with express and can be setup with the following code:
+Twig.js is compatible with Express 2 and 3 and can be setup with the following code:
 
 ### app.js
 
@@ -27,7 +27,7 @@ app.configure(function () {
     app.set("view options", { layout: false });
 });
 
-app.register('twig', twig);
+app.register('twig', twig); // remove this line if using express 3
 
 app.get('/', function(req, res){
   res.render('index', {
