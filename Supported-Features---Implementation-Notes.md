@@ -1,0 +1,85 @@
+# Differences / Implementation Notes
+
+ - currently twig.js does not have the same auto-escaping that Twig does. 
+ - Macros are not yet supported
+
+## Feature Support
+
+Built-in Tags:
+
+ - `autoescape`: 
+ - `block`: **Supported**
+ - `do`: 
+ - `extends`: **Supported**
+ - `filter`: **Supported**
+ - `flush`: 
+ - `for`: **Supported**
+ - `from`: 
+ - `if`: **Supported**
+ - `import`: 
+ - `include`: 
+ - `macro`: 
+ - `raw`: 
+ - `sandbox`: 
+ - `set`: **Supported**
+ - `spaceless`: 
+ - `use`: **Supported**
+
+Built-in Filters:
+
+ - `capitalize`: **Supported**
+ - `convert_encoding`: 
+ - `date`: **Supported**
+ - `default`: **Supported**
+ - `escape`: 
+ - `format`: **Supported**
+ - `join`: **Supported**
+ - `json_encode`: **Supported**
+ - `keys`: **Supported**
+ - `length`: **Supported**
+ - `lower`: **Supported**
+ - `merge`: **Supported**
+ - `nl2br`: 
+ - `number_format`: 
+ - `raw`: 
+ - `replace`: **Supported**
+ - `reverse`: **Supported**
+ - `slice`: 
+ - `sort`: **Supported**
+ - `striptags`: **Supported**
+ - `title`: **Supported**
+ - `trim`: 
+ - `upper`: **Supported**
+ - `url_encode`: **Supported**
+
+Built-in Functions:
+ - `attribute`: 
+ - `block`: 
+ - `constant`: 
+ - `cycle`: **Supported**
+ - `date`: **Supported**
+ - `dump`: 
+ - `parent`: 
+ - `random`: 
+ - `range`: **Supported**
+    
+Built-in Tests: 
+
+ - `constant`: 
+ - `defined`: **Supported**
+ - `divisibleby`: **Supported**
+ - `empty`: **Supported**
+ - `even`: **Supported**
+ - `iterable`: 
+ - `null` / `none`: **Supported** (but missing alias `null`)
+ - `odd`: **Supported**
+ - `sameas`: **Supported**
+    
+Built-in Operators: 
+
+ - `in`: **Supported**
+ - `is`: **Supported**
+ - Math (`+`, `-`, `/`, `%`, `*`, `**`): **Supported**
+ - Logic (`and`, `or`, `not`, `()`): **Supported**
+ - Comparisons (`==`, `!=`, `<`, `>`, `>=`, `<=`, `===`): **Supported**
+ - Others (`..`, `|`, `~`, `.`, `[]`, `?:`): **Supported** except `..`
