@@ -8,6 +8,10 @@ You can get Twig.js by either of the following methods:
 
 2. Download an archive of the latest as a [zip](https://github.com/justjohn/twig.js/zipball/master) or [tgz](https://github.com/justjohn/twig.js/tarball/master)
 
+## Implementation Details
+
+See the [implementation details](https://github.com/justjohn/twig.js/wiki/Supported-Features---Implementation-Notes) wiki page for a list of supported filters/functions/tags/tests.
+
 ## Node Usage
 
 Twig.js is available as a Node package which you can install from npm
