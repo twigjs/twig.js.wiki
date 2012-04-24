@@ -71,7 +71,7 @@ Built-in Tests:
  - `empty`: **Supported**
  - `even`: **Supported**
  - `iterable`: 
- - `null` / `none`: **Supported** (but missing alias `null`)
+ - `null` / `none`: **Supported**
  - `odd`: **Supported**
  - `sameas`: **Supported**
     
