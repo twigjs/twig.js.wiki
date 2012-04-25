@@ -1,4 +1,6 @@
-# Download
+# twig.js
+
+## Download
 
 You can get Twig.js by either of the following methods:
 
