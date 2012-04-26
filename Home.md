@@ -12,7 +12,7 @@ You can get Twig.js by either of the following methods:
 
 ## Implementation Details
 
-See the [implementation details](https://github.com/justjohn/twig.js/wiki/Supported-Features---Implementation-Notes) wiki page for a list of supported filters/functions/tags/tests.
+See the [implementation details](https://github.com/justjohn/twig.js/wiki/Implementation-Notes) wiki page for a list of supported filters/functions/tags/tests.
 
 ## Node Usage
 
