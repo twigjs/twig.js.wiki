@@ -12,7 +12,7 @@ Built-in Tags:
  - `do`: 
  - `extends`: **Supported**
  - `filter`: **Supported**
- - `flush`: 
+ - `flush`: N/A
  - `for`: **Supported**
  - `from`: 
  - `if`: **Supported**
@@ -31,7 +31,7 @@ Built-in Filters:
  - `convert_encoding`: 
  - `date`: **Supported**
  - `default`: **Supported**
- - `escape`: 
+ - `escape`: **Supported**
  - `format`: **Supported**
  - `join`: **Supported**
  - `json_encode`: **Supported**
@@ -39,7 +39,7 @@ Built-in Filters:
  - `length`: **Supported**
  - `lower`: **Supported**
  - `merge`: **Supported**
- - `nl2br`: 
+ - `nl2br`: **Supported**
  - `number_format`: 
  - `raw`: 
  - `replace`: **Supported**
@@ -58,7 +58,7 @@ Built-in Functions:
  - `constant`: 
  - `cycle`: **Supported**
  - `date`: **Supported**
- - `dump`: 
+ - `dump`: **Supported**
  - `parent`: 
  - `random`: 
  - `range`: **Supported**
@@ -82,4 +82,4 @@ Built-in Operators:
  - Math (`+`, `-`, `/`, `%`, `*`, `**`): **Supported**
  - Logic (`and`, `or`, `not`, `()`): **Supported**
  - Comparisons (`==`, `!=`, `<`, `>`, `>=`, `<=`, `===`): **Supported**
- - Others (`..`, `|`, `~`, `.`, `[]`, `?:`): **Supported** except `..`
+ - Others (`..`, `|`, `~`, `.`, `[]`, `?:`): **Supported**
