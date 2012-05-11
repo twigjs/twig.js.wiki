@@ -40,7 +40,7 @@ Built-in Filters:
  - `lower`: **Supported**
  - `merge`: **Supported**
  - `nl2br`: **Supported**
- - `number_format`: 
+ - `number_format`: **Supported**
  - `raw`: 
  - `replace`: **Supported**
  - `reverse`: **Supported**
