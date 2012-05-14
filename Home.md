@@ -58,7 +58,7 @@ From the browser, Twig.js can be used with inline templates or templates loaded 
 ```js
 var template = twig({
     id: "list", // id is optional, but useful for referencing the template later
-    data: "{% for value is list %}{{ value }}, {% endfor %}"
+    data: "{% for value in list %}{{ value }}, {% endfor %}"
 });
 
 var output = template.render({
