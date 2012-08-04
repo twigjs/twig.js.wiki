@@ -24,6 +24,29 @@ Twig.js is compatible with Express 2 and 3 and can be setup with the following c
 
 ### app.js
 
+**Express 3**
+
+```js
+var Twig = require("twig"),
+    express = require('express'),
+    app = express();
+
+// This section is optional and used to configure twig.
+app.set("twig options", { 
+    strict_variables: false
+});
+
+app.get('/', function(req, res){
+  res.render('index.twig', {
+    message : "Hello World"
+  });
+});
+
+app.listen(9999);
+```
+
+**Express 2**
+
 ```js
 var twig = require("twig"),
     app = require('express').createServer();
@@ -33,7 +56,7 @@ app.configure(function () {
     app.set("view options", { layout: false });
 });
 
-app.register('twig', twig); // remove this line if using express 3
+app.register('twig', twig);
 
 app.get('/', function(req, res){
   res.render('index', {
