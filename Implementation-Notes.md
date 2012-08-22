@@ -59,7 +59,7 @@ Built-in Functions:
  - `cycle`: **Supported**
  - `date`: **Supported**
  - `dump`: **Supported**
- - `parent`: 
+ - `parent`: **Supported**
  - `random`: 
  - `range`: **Supported**
     
