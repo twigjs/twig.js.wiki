@@ -1,5 +1,17 @@
 # twig.js
 
+[![Build Status](https://secure.travis-ci.org/justjohn/twig.js.png)](http://travis-ci.org/#!/justjohn/twig.js)
+
+# About
+
+Twig.js is a pure JavaScript implementation of the Twig PHP templating language
+(<http://twig.sensiolabs.org/>)
+
+The goal is to provide a library that is compatible with both browsers and server side containers such as node.js.
+
+Twig.js is currently a work in progress and supports a limited subset
+of the Twig templating language (with more coming).
+
 ## Download
 
 You can get Twig.js by either of the following methods:
