@@ -48,7 +48,7 @@ Built-in Filters:
  - `sort`: **Supported**
  - `striptags`: **Supported**
  - `title`: **Supported**
- - `trim`: 
+ - `trim`: **Supported**
  - `upper`: **Supported**
  - `url_encode`: **Supported**
 
