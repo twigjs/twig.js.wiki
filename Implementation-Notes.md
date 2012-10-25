@@ -17,7 +17,7 @@ Built-in Tags:
  - `from`: 
  - `if`: **Supported**
  - `import`: 
- - `include`: 
+ - `include`: **Supported**
  - `macro`: 
  - `raw`: 
  - `sandbox`: 
