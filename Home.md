@@ -39,31 +39,47 @@ Twig.js is compatible with Express 2 and 3 and can be setup with the following c
 **Express 3**
 
 ```js
-var Twig = require("twig"),
-    express = require('express'),
+var express = require('express'),
     app = express();
 
-// This section is optional and used to configure twig.
-app.set("twig options", { 
-    strict_variables: false
+app.configure(function(){
+    app.set('views', __dirname + '/views');
+    app.set('view engine', 'twig');
+
+    // This section is optional and can be used to configure twig.
+    app.set('twig options', { 
+        strict_variables: false
+    });
 });
 
 app.get('/', function(req, res){
-  res.render('index.twig', {
-    message : "Hello World"
-  });
+    res.render('index', {
+        message : "Hello World"
+    });
 });
 
 app.listen(9999);
 ```
-
-See the [Express 2 page](/justjohn/twig.js/wiki/Express-2) for compatibility with Express 2.
 
 ### views/index.twig
 
 ```html
 Message of the moment: <b>{{ message }}</b>
 ```
+
+### Using a custom file extension
+
+You can use a custom file extension by registering twig as the view engine for the extension you want. For example, to use the html extension, you would use: 
+
+```js
+twig = require('twig');
+
+// ... in app.configure
+app.set('view engine', 'html');
+app.engine('html', twig.__express);
+```
+
+See the [Express 2 page](/justjohn/twig.js/wiki/Express-2) for compatibility with Express 2.
 
 ## Browser Usage
 
