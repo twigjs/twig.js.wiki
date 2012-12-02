@@ -57,7 +57,7 @@ app.get('/', function(req, res){
 app.listen(9999);
 ```
 
-See the [Express 2 page](/justjohn/twig.js/wiki/Express2) for compatibility with Express 2.
+See the [Express 2 page](/justjohn/twig.js/wiki/Express-2) for compatibility with Express 2.
 
 ### views/index.twig
 
