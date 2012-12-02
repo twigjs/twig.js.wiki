@@ -1,5 +1,7 @@
 **Express 2**
 
+The following example shows how to use twig.js with express 2.
+
 ```js
 var twig = require("twig"),
     app = require('express').createServer();
