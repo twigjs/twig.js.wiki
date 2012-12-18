@@ -43,4 +43,4 @@ Then, in your templates you can use:
 
 ## Tags
 
-See [Extending-twig.js-With-Custom-Tags](https://github.com/justjohn/twig.js/wiki/Extending-twig.js-With-Custom-Tags)
+See [Extending twig.js with Custom Tags](https://github.com/justjohn/twig.js/wiki/Extending-twig.js-With-Custom-Tags)
