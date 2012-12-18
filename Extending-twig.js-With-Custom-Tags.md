@@ -7,6 +7,7 @@ Twig.extends(function(Twig) {
     // The external Twig object is available as Twig.exports
 
     ... extend tags here ...
+    Twig.exports.extendTag({...});
 });
 ```
 
