@@ -14,13 +14,17 @@ of the Twig templating language (with more coming).
 
 ## Download
 
-You can get Twig.js by either of the following methods:
+You can get Twig.js by any of the following methods:
 
 1. Clone the repository 
 
     `git clone git://github.com/justjohn/twig.js.git`
 
-2. Download an archive of the latest as a [zip](https://github.com/justjohn/twig.js/zipball/master) or [tgz](https://github.com/justjohn/twig.js/tarball/master)
+1. Download using Bower:
+
+    `bower install twig.js`
+
+1. Download an archive of the latest as a [zip](https://github.com/justjohn/twig.js/zipball/master) or [tgz](https://github.com/justjohn/twig.js/tarball/master)
 
 ## Implementation Details
 
