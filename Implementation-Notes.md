@@ -44,7 +44,7 @@ Built-in Filters:
  - `raw`: 
  - `replace`: **Supported**
  - `reverse`: **Supported**
- - `slice`: 
+ - `slice`: **Supported**
  - `sort`: **Supported**
  - `striptags`: **Supported**
  - `title`: **Supported**
@@ -54,7 +54,7 @@ Built-in Filters:
 
 Built-in Functions:
  - `attribute`: 
- - `block`: 
+ - `block`: **Supported**
  - `constant`: 
  - `cycle`: **Supported**
  - `date`: **Supported**
