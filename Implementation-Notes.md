@@ -18,7 +18,7 @@ Built-in Tags:
  - `if`: **Supported**
  - `import`: 
  - `include`: **Supported**
- - `macro`: !!!!!
+ - `macro`: 
  - `raw`: 
  - `sandbox`: 
  - `set`: **Supported**
@@ -27,25 +27,34 @@ Built-in Tags:
 
 Built-in Filters:
 
+ - `abs`: **Supported**
+ - `batch`: 
  - `capitalize`: **Supported**
- - `convert_encoding`: 
+ - `convert_encoding`: N/A
  - `date`: **Supported**
+ - `date_modify`: **Supported**
  - `default`: **Supported**
  - `escape`: **Supported**
+ - `first`: **Supported**
  - `format`: **Supported**
  - `join`: **Supported**
  - `json_encode`: **Supported**
  - `keys`: **Supported**
+ - `last`: **Supported**
  - `length`: **Supported**
  - `lower`: **Supported**
  - `merge`: **Supported**
  - `nl2br`: **Supported**
  - `number_format`: **Supported**
+ - `merge`: **Supported**
+ - `upper`: **Supported**
  - `raw`: 
  - `replace`: **Supported**
  - `reverse`: **Supported**
+ - `round`: 
  - `slice`: **Supported**
  - `sort`: **Supported**
+ - `split`: **Supported**
  - `striptags`: **Supported**
  - `title`: **Supported**
  - `trim`: **Supported**
@@ -59,9 +68,13 @@ Built-in Functions:
  - `cycle`: **Supported**
  - `date`: **Supported**
  - `dump`: **Supported**
+ - `include`: 
+ - `max`: 
+ - `min`: 
  - `parent`: **Supported**
  - `random`: 
  - `range`: **Supported**
+ - `source`: 
     
 Built-in Tests: 
 
