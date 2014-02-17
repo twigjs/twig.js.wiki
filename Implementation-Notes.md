@@ -14,15 +14,15 @@ Built-in Tags:
  - `filter`: **Supported**
  - `flush`: N/A
  - `for`: **Supported**
- - `from`: 
+ - `from`: **Supported**
  - `if`: **Supported**
- - `import`: 
+ - `import`: **Supported**
  - `include`: **Supported**
- - `macro`: 
+ - `macro`: **Supported**
  - `raw`: 
  - `sandbox`: 
  - `set`: **Supported**
- - `spaceless`: 
+ - `spaceless`: **Supported**
  - `use`: **Supported**
 
 Built-in Filters:
@@ -62,7 +62,7 @@ Built-in Filters:
  - `url_encode`: **Supported**
 
 Built-in Functions:
- - `attribute`: 
+ - `attribute`: **Supported**
  - `block`: **Supported**
  - `constant`: 
  - `cycle`: **Supported**
