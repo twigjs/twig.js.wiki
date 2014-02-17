@@ -1,7 +1,6 @@
 # Differences / Implementation Notes
 
- - currently twig.js does not have the same auto-escaping that Twig does. 
- - Macros are not yet supported
+ - currently twig.js does not have the same auto-escaping that Twig does.
 
 ## Feature Support
 
