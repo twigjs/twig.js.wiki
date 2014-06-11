@@ -68,8 +68,8 @@ Built-in Functions:
  - `date`: **Supported**
  - `dump`: **Supported**
  - `include`: 
- - `max`: 
- - `min`: 
+ - `max`: Open Pull Request #164 
+ - `min`: Open Pull Request #164 
  - `parent`: **Supported**
  - `random`: 
  - `range`: **Supported**
@@ -82,7 +82,7 @@ Built-in Tests:
  - `divisibleby`: **Supported**
  - `empty`: **Supported**
  - `even`: **Supported**
- - `iterable`: 
+ - `iterable`: Open Pull Request #165 
  - `null` / `none`: **Supported**
  - `odd`: **Supported**
  - `sameas`: **Supported**
