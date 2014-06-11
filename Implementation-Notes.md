@@ -27,7 +27,7 @@ Built-in Tags:
 Built-in Filters:
 
  - `abs`: **Supported**
- - `batch`: 
+ - `batch`: **Supported**
  - `capitalize`: **Supported**
  - `convert_encoding`: N/A
  - `date`: **Supported**
@@ -50,7 +50,7 @@ Built-in Filters:
  - `raw`: 
  - `replace`: **Supported**
  - `reverse`: **Supported**
- - `round`: 
+ - `round`: **Supported**
  - `slice`: **Supported**
  - `sort`: **Supported**
  - `split`: **Supported**
