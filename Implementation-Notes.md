@@ -46,7 +46,6 @@ Built-in Filters:
  - `nl2br`: **Supported**
  - `number_format`: **Supported**
  - `merge`: **Supported**
- - `upper`: **Supported**
  - `raw`: 
  - `replace`: **Supported**
  - `reverse`: **Supported**
