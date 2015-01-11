@@ -70,7 +70,7 @@ Built-in Functions:
  - `max`: Open Pull Request #164 
  - `min`: Open Pull Request #164 
  - `parent`: **Supported**
- - `random`: Open Pull Request #166
+ - `random`: **Supported**
  - `range`: **Supported**
  - `source`: 
     
