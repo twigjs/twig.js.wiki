@@ -11,4 +11,4 @@ In order work on twig.js you will need [node](http://nodejs.org/) installed to r
 3. Make your changes to the source files in `src/`
 4. Add/update tests in `test/`
 5. Run `make` to build twig.js and twig.min.js
-6. Run `make test` to run the Mocha tests
+6. Run `make test` to run the Mocha tests via node.js or open the `test/` directory in a web browser (via a web server, `file:///path/to/twig.js/test` won't work)
