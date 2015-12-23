@@ -26,6 +26,8 @@ You can get Twig.js by any of the following methods:
 
 1. Download an archive of the latest as a [zip](https://github.com/justjohn/twig.js/zipball/master) or [tgz](https://github.com/justjohn/twig.js/tarball/master)
 
+The files `twig.js` and `twig.min.js` may not be up-to-date (they will be rebuilt when releasing a new version). Run `make` (or `make -B` to force building) to create these files.
+
 ## Implementation Details
 
 See the [implementation details](https://github.com/justjohn/twig.js/wiki/Implementation-Notes) wiki page for a list of supported filters/functions/tags/tests.
