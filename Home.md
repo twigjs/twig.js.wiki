@@ -159,3 +159,23 @@ var postsHTML = twig({ ref: "posts" }).render(posts);
 // Display the rendered template
 document.getElementById("posts").innerHTML = postsHTML;
 ```
+
+
+### Namespaces
+
+```js
+var template = Twig.twig({
+    data: your-template,
+    namespaces: { 'my-project': 'path/to/views/folder/' }
+}).render();
+```
+
+When referencing another template, instead of using the relative path you can use the namespaces that were previously defined.
+
+Ex:
+```
+{# your-template.twig #}
+{% extends "my-project::template.twig" %}
+```
+
+The "my-project::" will now point to "path/to/views/folder/".
