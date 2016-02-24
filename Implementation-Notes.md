@@ -67,8 +67,8 @@ Built-in Functions:
  - `date`: **Supported**
  - `dump`: **Supported**
  - `include`: 
- - `max`: Open Pull Request #164 
- - `min`: Open Pull Request #164 
+ - `max`: **Supported**
+ - `min`: **Supported**
  - `parent`: **Supported**
  - `random`: **Supported**
  - `range`: **Supported**
