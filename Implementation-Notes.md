@@ -94,3 +94,4 @@ Built-in Operators:
  - Logic (`and`, `or`, `not`, `()`): **Supported**
  - Comparisons (`==`, `!=`, `<`, `>`, `>=`, `<=`, `===`): **Supported**
  - Others (`..`, `|`, `~`, `.`, `[]`, `?:`): **Supported**
+ - Null-coalescing (`??`): Issue #319 open
