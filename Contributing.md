@@ -18,4 +18,5 @@ In order work on twig.js you will need [node](http://nodejs.org/) installed to r
 1. If possible, create tests (in the `test/` directory) which test your changes. E.g. if you found and fixed a bug, create a test which fails in the buggy version.
 2. Please commit only changes in the source code, not in the built files like `twig.js`, `twig.min.js`, etc. as they blow up the repository and create conflicts when merging pull requests. We build a final file when releasing a new version.
 3. If possible, rebase your changes to the current master.
-4. Push a branch to your fork on Github, create a pull request there.
+4. Tidy up your commit history. I think it's important to have distinct commits, so that you can follow development process, but readability suffers from too many commits just fixing stuff.
+5. Push a branch to your fork on Github, create a pull request there.
