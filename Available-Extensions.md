@@ -1,5 +1,7 @@
 Markdown Tag
 ------------
-A `markdown` tag that passes through the tag content to the 'marked' parser. It also takes into account the indentation level of the first line of markdown (so the markdown parser doesn't think that every line is a `pre` block).
 
-&rarr; https://github.com/jordanlev/twig-js-markdown-tag
+Compile markdown right in your templates with `{% markdown %}…{% endmarkdown %}` or `{% markdown 'path/to/file.md' %}{% endmarkdown %}` syntax. Uses [marked](https://github.com/chjj/marked) compiler, works well with [gulp-twig](https://github.com/zimmen/gulp-twig), provides typescript definitions, thoroughly tested. See [readme](https://github.com/ianbytchek/twig-js-markdown) for more details.
+
+Source: [ianbytchek/twig-js-markdown](https://github.com/ianbytchek/twig-js-markdown)  
+Npm: [twig-markdown](https://www.npmjs.com/package/twig-markdown)
