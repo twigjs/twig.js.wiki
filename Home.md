@@ -12,6 +12,10 @@ The goal is to provide a library that is compatible with both browsers and serve
 Twig.js is currently a work in progress and supports a limited subset
 of the Twig templating language (with more coming).
 
+## NEWS
+
+* 6/10/2016 - Twig is now available as a template engine in [Keystone.js](http://keystonejs.com)
+
 ## Download
 
 You can get Twig.js by any of the following methods:
