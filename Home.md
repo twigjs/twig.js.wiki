@@ -1,6 +1,6 @@
 # twig.js
 
-[![Build Status](https://secure.travis-ci.org/justjohn/twig.js.png)](http://travis-ci.org/#!/justjohn/twig.js)
+[![Build Status](https://secure.travis-ci.org/twigjs/twig.js.png)](http://travis-ci.org/#!/twigjs/twig.js)
 
 # About
 
