@@ -42,6 +42,18 @@ Twig.js is available as a Node package which you can install from npm
 
     npm install twig
 
+### Usage without Express
+
+If you don't want to use Express, you can render a template with the following method:
+
+```js
+import Twig from 'twig';
+Twig.renderFile('./path/to/someFile.twig', {foo:'bar'}, (err, html) => {
+  html; // compiled string
+});
+```
+
+
 Twig.js is compatible with Express 2 and 3 and can be setup with the following code:
 
 ### app.js
