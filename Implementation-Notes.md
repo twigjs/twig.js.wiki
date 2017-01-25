@@ -8,7 +8,8 @@ Built-in Tags:
 
  - `autoescape`: 
  - `block`: **Supported**
- - `do`: 
+ - `do`:
+ - `embed`: **Supported** 
  - `extends`: **Supported**
  - `filter`: **Supported**
  - `flush`: N/A
