@@ -1,7 +1,7 @@
 Extending twig.js with new tag types is handled differently then filters or functions, since tags require access to the internal twig.js parsers. This means you have to do the extension through the `Twig.extends` function, which allows access to the internal Twig object.
 
 ```js
-Twig.extends(function(Twig) {
+Twig.extend(function(Twig) {
     // In the context of this functions, Twig new refers to the internal Twig object.
     // this allows access to functionality that is normally not exposed.
     // The external Twig object is available as Twig.exports
