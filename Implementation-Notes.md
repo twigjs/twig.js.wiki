@@ -93,6 +93,7 @@ Built-in Operators:
  - `is`: **Supported**
  - Math (`+`, `-`, `/`, `%`, `*`, `**`): **Supported**
  - Logic (`and`, `or`, `not`, `()`): **Supported**
+ - Bitwise (`b-and`, `b-or`, `b-xor`): **Supported**
  - Comparisons (`==`, `!=`, `<`, `>`, `>=`, `<=`, `===`): **Supported**
  - Others (`..`, `|`, `~`, `.`, `[]`, `?:`): **Supported**
  - Null-coalescing (`??`): Issue [#319](https://github.com/justjohn/twig.js/issues/319) open
