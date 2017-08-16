@@ -82,7 +82,7 @@ Built-in Tests:
  - `divisibleby`: **Supported**
  - `empty`: **Supported**
  - `even`: **Supported**
- - `iterable`: Open Pull Request #165 
+ - `iterable`: **Supported** 
  - `null` / `none`: **Supported**
  - `odd`: **Supported**
  - `sameas`: **Supported**
