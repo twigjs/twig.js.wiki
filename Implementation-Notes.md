@@ -1,15 +1,15 @@
 # Differences / Implementation Notes
 
- - currently twig.js does not have the same auto-escaping that Twig does.
+- currently twig.js does not have the same auto-escaping that Twig does.
 
 ## Feature Support
 
 Built-in Tags:
 
- - `autoescape`: 
+ - `autoescape`:
  - `block`: **Supported**
  - `do`:
- - `embed`: **Supported** 
+ - `embed`: **Supported**
  - `extends`: **Supported**
  - `filter`: **Supported**
  - `flush`: N/A
@@ -19,13 +19,14 @@ Built-in Tags:
  - `import`: **Supported**
  - `include`: **Supported**
  - `macro`: **Supported**
- - `raw`: 
- - `sandbox`: 
+ - `sandbox`:
  - `set`: **Supported**
  - `spaceless`: **Supported**
  - `use`: **Supported**
+ - `verbatim`: **Supported**
+ - `with`: **Supported**
 
-Built-in Filters:
+Filters
 
  - `abs`: **Supported**
  - `batch`: **Supported**
@@ -46,8 +47,7 @@ Built-in Filters:
  - `merge`: **Supported**
  - `nl2br`: **Supported**
  - `number_format`: **Supported**
- - `merge`: **Supported**
- - `raw`: 
+ - `raw`:
  - `replace`: **Supported**
  - `reverse`: **Supported**
  - `round`: **Supported**
@@ -59,21 +59,6 @@ Built-in Filters:
  - `trim`: **Supported**
  - `upper`: **Supported**
  - `url_encode`: **Supported**
-
-Built-in Functions:
- - `attribute`: **Supported**
- - `block`: **Supported**
- - `constant`: 
- - `cycle`: **Supported**
- - `date`: **Supported**
- - `dump`: **Supported**
- - `include`: 
- - `max`: **Supported**
- - `min`: **Supported**
- - `parent`: **Supported**
- - `random`: **Supported**
- - `range`: **Supported**
- - `source`: **Supported**
     
 Built-in Tests: 
 
