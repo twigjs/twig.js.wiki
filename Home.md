@@ -106,7 +106,7 @@ From the browser, Twig.js can be used with inline templates or templates loaded 
 ### Inline Templates
 
 ```js
-var template = twig({
+var template = Twig.twig({
     id: "list", // id is optional, but useful for referencing the template later
     data: "{% for value in list %}{{ value }}, {% endfor %}"
 });
@@ -122,7 +122,7 @@ If an **id** is provided when you create a template, you can reference the templ
 
 ```js
 // Elsewhere in your application
-var output = twig({ ref: "list" }).render({
+var output = Twig.twig({ ref: "list" }).render({
     list: ["a", "b", "c"]
 });
 
@@ -177,7 +177,7 @@ document.getElementById("posts").innerHTML = postsHTML;
 
 ```js
 var template = Twig.twig({
-    data: your-template,
+    data: 'your-template',
     namespaces: { 'my-project': 'path/to/views/folder/' }
 }).render();
 ```
