@@ -81,4 +81,4 @@ Built-in Operators:
  - Bitwise (`b-and`, `b-or`, `b-xor`): **Supported**
  - Comparisons (`==`, `!=`, `<`, `>`, `>=`, `<=`, `===`): **Supported**
  - Others (`..`, `|`, `~`, `.`, `[]`, `?:`): **Supported**
- - Null-coalescing (`??`): Issue [#319](https://github.com/justjohn/twig.js/issues/319) open
+ - Null-coalescing (`??`): **Supported**
