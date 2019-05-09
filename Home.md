@@ -190,4 +190,8 @@ Ex:
 {% extends "my-project::template.twig" %}
 ```
 
-The "my-project::" will now point to "path/to/views/folder/".
+The "my-project::" will now point to "path/to/views/folder/". It works with the `@` sign too:
+
+```
+{% include('@my-project/template.twig') %}
+```
