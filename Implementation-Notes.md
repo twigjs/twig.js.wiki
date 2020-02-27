@@ -41,7 +41,7 @@ Filters
  - `join`: **Supported**
  - `json_encode`: **Supported**
  - `keys`: **Supported**
- - `last`: **Supported** Note: Doesn't work for numbers. E.g. `{{ 14|last }}` returns `''`, not `4`.
+ - `last`: **Supported** Note: Doesn't work for numbers (`{{ 14|last }}` returns `''`, not `4`). See #725
  - `length`: **Supported**
  - `lower`: **Supported**
  - `merge`: **Supported**
