@@ -6,97 +6,120 @@
 
 Built-in Tags:
 
- - `autoescape`:
- - `block`: **Supported**
- - `do`:
- - `embed`: **Supported**
- - `extends`: **Supported**
- - `filter`: **Supported**
+ - `apply`: ???
+ - `autoescape`: ???
+ - `block`: _Supported_
+ - `cache`: ???
+ - `deprecated`: ???
+ - `do`: ???
+ - `embed`: _Supported_
+ - `extends`: _Supported_
  - `flush`: N/A
- - `for`: **Supported**
- - `from`: **Supported**
- - `if`: **Supported**
- - `import`: **Supported**
- - `include`: **Supported**
- - `macro`: **Supported**
- - `sandbox`:
- - `set`: **Supported**
- - `spaceless`: **Supported**
- - `use`: **Supported**
- - `verbatim`: **Supported**
- - `with`: **Supported**
+ - `for`: _Supported_
+ - `from`: _Supported_
+ - `if`: _Supported_
+ - `import`: _Supported_
+ - `include`: _Supported_
+ - `macro`: _Supported_
+ - `sandbox`: ???
+ - `set`: _Supported_
+ - `use`: _Supported_
+ - `verbatim`: _Supported_
+ - `with`: _Supported_
 
 Built-in Filters
 
- - `abs`: **Supported**
- - `batch`: **Supported**
- - `capitalize`: **Supported**
+ - `abs`: _Supported_
+ - `batch`: _Supported_
+ - `capitalize`: _Supported_
+ - `column`: ???
  - `convert_encoding`: N/A
- - `date`: **Supported**
- - `date_modify`: **Supported**
- - `default`: **Supported**
- - `escape`: **Supported**
- - `first`: **Supported**
- - `format`: **Supported**
- - `join`: **Supported**
- - `json_encode`: **Supported**
- - `keys`: **Supported**
- - `last`: **Supported**
- - `length`: **Supported**
- - `lower`: **Supported**
- - `merge`: **Supported**
- - `nl2br`: **Supported**
- - `number_format`: **Supported**
- - `raw`:
- - `replace`: **Supported**
- - `reverse`: **Supported**
- - `round`: **Supported**
- - `slice`: **Supported**
- - `sort`: **Supported**
- - `split`: **Supported**
- - `striptags`: **Supported**
- - `title`: **Supported**
- - `trim`: **Supported**
- - `upper`: **Supported**
- - `url_encode`: **Supported**
+ - `country_name`: ???
+ - `currency_name`: ???
+ - `currency_symbol`: ???
+ - `data_uri`: ???
+ - `date`: _Supported_
+ - `date_modify`: _Supported_
+ - `default`: _Supported_
+ - `escape`: _Supported_
+ - `filter`: _Supported_
+ - `first`: _Supported_
+ - `format`: _Supported_
+ - `format_currency`: ???
+ - `format_date`: ???
+ - `format_datetime`: ???
+ - `format_number`: ???
+ - `format_time`: ???
+ - `html_to_markdown`: ???
+ - `inky_to_html`: ???
+ - `inline_css`: ???
+ - `join`: _Supported_
+ - `json_encode`: _Supported_
+ - `keys`: _Supported_
+ - `language_name`: ???
+ - `last`: _Supported_
+ - `length`: _Supported_
+ - `locale_name`: ???
+ - `lower`: _Supported_
+ - `map`: ???
+ - `markdown_to_html`: ???
+ - `merge`: _Supported_
+ - `nl2br`: _Supported_
+ - `number_format`: _Supported_
+ - `raw`: ???
+ - `replace`: _Supported_
+ - `reverse`: _Supported_
+ - `round`: _Supported_
+ - `slice`: _Supported_
+ - `sort`: _Supported_
+ - `spaceless`: _Supported_
+ - `split`: _Supported_
+ - `striptags`: _Supported_
+ - `timezone_name`: ???
+ - `title`: _Supported_
+ - `trim`: _Supported_
+ - `u`: ???
+ - `upper`: _Supported_
+ - `url_encode`: _Supported_
     
 Built-in Functions:
  - `attribute`: ???
- - `block`: ??
- - `constant`: ??
- - `cycle`: ??
- - `date`: ??
- - `dump`: ??
- - `html_classes`: ??
+ - `block`: ???
+ - `constant`: ???
+ - `cycle`: ???
+ - `date`: ???
+ - `dump`: ???
+ - `html_classes`: ???
  - `include`: Throws error: "include function does not exist and is not defined in the context" https://github.com/twigjs/twig.js/issues/392
- - `max`: ??
- - `min`: ??
- - `parent`: ??
- - `random`: ??
- - `range`: ??
- - `source`: ??
- - `country_timezones`: ??
- - `template_from_string`: ??
+ - `max`: ???
+ - `min`: ???
+ - `parent`: ???
+ - `random`: ???
+ - `range`: ???
+ - `source`: ???
+ - `country_timezones`: ???
+ - `template_from_string`: ???
 
 Built-in Tests: 
 
  - `constant`: 
- - `defined`: **Supported**
- - `divisibleby`: **Supported**
- - `empty`: **Supported**
- - `even`: **Supported**
- - `iterable`: **Supported** 
- - `null` / `none`: **Supported**
- - `odd`: **Supported**
- - `sameas`: **Supported**
+ - `defined`: _Supported_
+ - `divisibleby`: _Supported_
+ - `empty`: _Supported_
+ - `even`: _Supported_
+ - `iterable`: _Supported_ 
+ - `null` / `none`: _Supported_
+ - `odd`: _Supported_
+ - `sameas`: _Supported_
     
 Built-in Operators: 
 
- - `in`: **Supported**
- - `is`: **Supported**
- - Math (`+`, `-`, `/`, `%`, `*`, `**`): **Supported**
- - Logic (`and`, `or`, `not`, `()`): **Supported**
- - Bitwise (`b-and`, `b-or`, `b-xor`): **Supported**
- - Comparisons (`==`, `!=`, `<`, `>`, `>=`, `<=`, `===`): **Supported**
- - Others (`..`, `|`, `~`, `.`, `[]`, `?:`): **Supported**
- - Null-coalescing (`??`): **Supported**
+ - `in`: _Supported_
+ - `is`: _Supported_
+ - Math (`+`, `-`, `/`, `%`, `*`, `**`): _Supported_
+ - Logic (`and`, `or`, `not`, `()`): _Supported_
+ - Bitwise (`b-and`, `b-or`, `b-xor`): _Supported_
+ - Comparisons (`==`, `!=`, `<`, `>`, `>=`, `<=`, `===`): _Supported_
+ - Others (`..`, `|`, `~`, `.`, `[]`, `?:`): _Supported_
+ - Null-coalescing (`??`): _Supported_
+ 
