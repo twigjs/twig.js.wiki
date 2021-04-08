@@ -4,7 +4,7 @@
 
 ## Feature Support
 
-[Built-in Tags](https://twig.symfony.com/doc/3.x/tags/index.html): e.g. `{% tagName %}`
+### [Built-in Tags](https://twig.symfony.com/doc/3.x/tags/index.html): e.g. `{% tagName %}`
 
  - `apply`: ???
  - `autoescape`: ???
@@ -27,7 +27,7 @@
  - `verbatim`: _Supported_
  - `with`: _Supported_
 
-[Built-in Filters](https://twig.symfony.com/doc/3.x/filters/index.html): e.g. `{{ variable|filterName }}`
+### [Built-in Filters](https://twig.symfony.com/doc/3.x/filters/index.html): e.g. `{{ variable|filterName }}`
 
  - `abs`: _Supported_
  - `batch`: _Supported_
@@ -82,7 +82,8 @@
  - `upper`: _Supported_
  - `url_encode`: _Supported_
     
-[Built-in Functions](https://twig.symfony.com/doc/3.x/functions/index.html): e.g. `{{ functionName(arguments) }}`
+### [Built-in Functions](https://twig.symfony.com/doc/3.x/functions/index.html): e.g. `{{ functionName(arguments) }}`
+
  - `attribute`: ???
  - `block`: ???
  - `constant`: ???
@@ -100,7 +101,7 @@
  - `country_timezones`: ???
  - `template_from_string`: ???
 
-[Built-in Tests](https://twig.symfony.com/doc/3.x/tests/index.html): e.g. `{{ variable is testName }}`
+### [Built-in Tests](https://twig.symfony.com/doc/3.x/tests/index.html): e.g. `{{ variable is testName }}`
 
  - `constant`: 
  - `defined`: _Supported_
@@ -112,7 +113,7 @@
  - `odd`: _Supported_
  - `sameas`: _Supported_
     
-[Built-in Operators](https://twig.symfony.com/doc/3.x/templates.html#expressions): 
+### [Built-in Operators](https://twig.symfony.com/doc/3.x/templates.html#expressions): 
 
  - `in`: _Supported_
  - `is`: _Supported_
