@@ -26,7 +26,7 @@ Built-in Tags:
  - `verbatim`: **Supported**
  - `with`: **Supported**
 
-Filters
+Built-in Filters
 
  - `abs`: **Supported**
  - `batch`: **Supported**
@@ -60,6 +60,24 @@ Filters
  - `upper`: **Supported**
  - `url_encode`: **Supported**
     
+Built-in Functions:
+ - `attribute`: ???
+ - `block`: ??
+ - `constant`: ??
+ - `cycle`: ??
+ - `date`: ??
+ - `dump`: ??
+ - `html_classes`: ??
+ - `include`: Throws error: "include function does not exist and is not defined in the context" https://github.com/twigjs/twig.js/issues/392
+ - `max`: ??
+ - `min`: ??
+ - `parent`: ??
+ - `random`: ??
+ - `range`: ??
+ - `source`: ??
+ - `country_timezones`: ??
+ - `template_from_string`: ??
+
 Built-in Tests: 
 
  - `constant`: 
