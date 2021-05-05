@@ -1,5 +1,6 @@
 # Differences / Implementation Notes
 
+- named arguments (e.g. `|filter(param = value)`) are not supported. See [#410](https://github.com/twigjs/twig.js/issues/410)
 - currently twig.js does not have the same auto-escaping that Twig does.
 
 ## Feature Support
