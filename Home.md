@@ -30,7 +30,7 @@ The files `twig.js` and `twig.min.js` may not be up-to-date (they will be rebuil
 
 ## Implementation Details
 
-See the [implementation details](https://github.com/justjohn/twig.js/wiki/Implementation-Notes) wiki page for a list of supported filters/functions/tags/tests.
+See the [implementation details](https://github.com/twigjs/twig.js/wiki/Implementation-Notes) wiki page for a list of supported filters/functions/tags/tests.
 
 ## Node Usage
 
