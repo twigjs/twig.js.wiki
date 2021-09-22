@@ -5,7 +5,7 @@
 # About
 
 Twig.js is a pure JavaScript implementation of the Twig PHP templating language
-(<http://twig.sensiolabs.org/>)
+(<https://twig.symfony.com/>)
 
 The goal is to provide a library that is compatible with both browsers and server side containers such as node.js.
 
